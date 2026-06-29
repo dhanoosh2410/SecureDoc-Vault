@@ -1,0 +1,97 @@
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #172033;
+  background: #f4f6f9;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.login-card, .panel, .card {
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(20, 31, 51, 0.08);
+}
+
+.login-card {
+  width: min(480px, 100%);
+  padding: 32px;
+}
+
+.eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 12px; color: #667085; font-weight: 700; }
+.muted { color: #667085; }
+.error { color: #b42318; background: #fff1f0; padding: 10px; border-radius: 10px; }
+.success { color: #027a48; background: #ecfdf3; padding: 10px; border-radius: 10px; }
+
+form { display: grid; gap: 12px; }
+label { font-weight: 700; font-size: 14px; }
+input, select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #cad5e2;
+  border-radius: 10px;
+}
+
+button {
+  border: 0;
+  border-radius: 10px;
+  background: #172033;
+  color: #fff;
+  padding: 10px 14px;
+}
+button:hover { opacity: .9; }
+button.active { background: #335cff; }
+
+.demo-users {
+  margin-top: 18px;
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: #475467;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  padding: 18px 28px;
+  background: #fff;
+  border-bottom: 1px solid #e3e8ef;
+}
+.topbar h2 { margin: 0; }
+.topbar p { margin: 4px 0 0; color: #667085; }
+.topbar nav { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.container { width: min(1200px, 100%); margin: 0 auto; padding: 28px; }
+.grid { display: grid; gap: 16px; }
+.cards { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: 20px; }
+.card { padding: 20px; display: grid; gap: 8px; }
+.card span { color: #667085; }
+.card strong { font-size: 28px; }
+.panel { padding: 22px; margin-bottom: 18px; overflow-x: auto; }
+.form-panel { max-width: 560px; }
+.reports { display: grid; grid-template-columns: 1fr; gap: 18px; }
+
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { padding: 11px 10px; border-bottom: 1px solid #e3e8ef; text-align: left; vertical-align: top; }
+th { color: #475467; background: #f8fafc; }
+.actions { display: flex; gap: 8px; }
+
+@media (max-width: 800px) {
+  .topbar { align-items: flex-start; flex-direction: column; }
+  .cards { grid-template-columns: 1fr; }
+}
